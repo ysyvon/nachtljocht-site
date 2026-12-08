@@ -508,6 +508,19 @@ button, input, textarea { font: inherit; }
 .panel-text .submission-action {
   margin: 20px 0 14px;
 }
+.submission-options {
+  margin-top: 1.6em;
+}
+.submission-option + .submission-divider {
+  margin: 2.3em 0 2.5em;
+}
+.submission-divider {
+  border: 0;
+  border-top: 1px solid var(--line);
+}
+.submission-option .submission-heading {
+  margin-top: 0;
+}
 .submission-button {
   min-height: 52px;
   padding: 0 17px;
@@ -527,6 +540,13 @@ button, input, textarea { font: inherit; }
 .submission-button:hover {
   background: var(--link-hover);
   color: var(--bg);
+}
+.submission-button--disabled,
+.submission-button--disabled:hover {
+  background: var(--button-bg);
+  color: var(--muted);
+  border-color: var(--line);
+  cursor: not-allowed;
 }
 .panel-title {
   margin: 0 auto 18px;
